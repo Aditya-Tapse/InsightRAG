@@ -1,0 +1,9 @@
+.env
+myenv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+chroma_store/
+data/
